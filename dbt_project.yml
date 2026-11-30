@@ -40,3 +40,7 @@ models:
     # Applies to all files under models/example/
     example:
       +materialized: table
+
+# dbt_project.yml
+dbt-cloud:
+    project-id: 70506183154015
